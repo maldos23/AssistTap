@@ -1,6 +1,6 @@
 [versions]
 agp = "9.4.1"
-ktlintGradle = "14.2.0"
+ktlintGradle = "15.0.1"
 ktlint = "1.5.0"
 detekt = "1.23.8"
 junit5 = "6.1.3"
